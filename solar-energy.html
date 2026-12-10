@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Solar Energy Analytics | Elena Chiriță</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a class="brand" href="index.html">EC / Data Analytics</a>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#connect">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <a class="btn secondary" href="projects.html">
+        ← Back to projects
+    </a>
+
+    <section class="case">
+
+        <div class="eyebrow">
+            Energy analytics · Case study 03
+        </div>
+
+        <h1>Solar Energy Analytics</h1>
+
+        <p class="lead">
+            Turning real-world energy data into smarter
+            household decisions.
+        </p>
+
+        <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">REST API</span>
+            <span class="tag">Power Query</span>
+            <span class="tag">DAX</span>
+            <span class="tag">JSON</span>
+            <span class="tag">Data Modelling</span>
+        </div>
+
+        <h2>Project Overview</h2>
+
+        <p>
+            I initiated this project to help my husband better
+            understand and manage our household's solar energy
+            system.
+        </p>
+
+        <p>
+            The main challenge was understanding how much usable
+            energy remained in our battery, how long it could
+            power our household and whether solar production
+            was sufficient to cover our electricity consumption.
+        </p>
+
+        <p>
+            Unlike projects based on simulated or publicly
+            available datasets, this project uses
+            <strong>real-world data collected directly from
+            our own residential photovoltaic system</strong>
+            through the Home Assistant REST API.
+        </p>
+
+        <h2>Project Objectives</h2>
+
+        <ul>
+            <li>Monitor solar production and household consumption.</li>
+            <li>Identify energy surpluses and deficits.</li>
+            <li>Calculate usable battery capacity.</li>
+            <li>Estimate remaining battery autonomy.</li>
+            <li>Estimate battery charging time.</li>
+            <li>Analyse historical energy performance.</li>
+            <li>Support energy planning using solar forecasts.</li>
+        </ul>
+
+        <h2>Dashboard 01 — Battery Management</h2>
+
+        <img
+            src="https://raw.githubusercontent.com/ElenaChirita/SolarEnergyAnalytics/main/Battery.png"
+            alt="Solar Energy and Battery Management Dashboard"
+            style="width:100%; border-radius:12px; margin:20px 0;"
+            loading="lazy">
+
+        <p>
+            The first dashboard focuses on energy balance,
+            battery performance and household energy availability.
+            Dynamic KPIs help users understand how much energy
+            remains available and how long it is expected to last.
+        </p>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Solar production versus household consumption.</li>
+            <li>Energy variance in kWh and percentage.</li>
+            <li>Battery state of charge and usable capacity.</li>
+            <li>Estimated battery autonomy.</li>
+            <li>Energy and time required to reach full charge.</li>
+            <li>Dynamic battery status and colour indicators.</li>
+        </ul>
+
+        <h2>Dashboard 02 — Solar Production & Forecast</h2>
+
+        <img
+            src="https://raw.githubusercontent.com/ElenaChirita/SolarEnergyAnalytics/main/Forecast.png"
+            alt="Solar Production and Forecast Dashboard"
+            style="width:100%; border-radius:12px; margin:20px 0;"
+            loading="lazy">
+
+        <p>
+            The second dashboard explores historical solar
+            production, household consumption patterns and
+            expected future energy availability.
+        </p>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Daily and historical solar production.</li>
+            <li>Day-over-day performance comparison.</li>
+            <li>Average, minimum and maximum daily production.</li>
+            <li>Weather and solar production forecasts.</li>
+            <li>Expected sunshine hours.</li>
+            <li>Household consumption trends.</li>
+        </ul>
+
+        <h2>Technical Implementation</h2>
+
+        <ul>
+            <li>REST API integration with Home Assistant.</li>
+            <li>JSON data extraction and transformation.</li>
+            <li>Data cleaning using Power Query.</li>
+            <li>Data modelling and table relationships.</li>
+            <li>Custom DAX measures and dynamic KPIs.</li>
+            <li>Time-series analysis.</li>
+            <li>Conditional formatting and interactive filtering.</li>
+        </ul>
+
+        <h2>Project Outcome</h2>
+
+        <p>
+            What began as a personal initiative to help my
+            husband manage our household's energy system
+            evolved into an end-to-end data analytics project.
+        </p>
+
+        <p>
+            This project demonstrates my ability to identify
+            a genuine user need, translate stakeholder
+            requirements into meaningful analytical metrics
+            and develop a practical, data-driven solution.
+        </p>
+
+        <p>
+            It also demonstrates how data analytics can
+            extend beyond traditional business environments
+            and create tangible value in everyday life.
+        </p>
+
+        <h2>Explore the Project</h2>
+
+        <p>
+            View the complete project documentation and
+            dashboard screenshots on GitHub.
+        </p>
+
+        <a class="btn"
+           href="https://github.com/ElenaChirita/SolarEnergyAnalytics"
+           target="_blank"
+           rel="noopener noreferrer">
+            View project on GitHub ↗
+        </a>
+
+        <a class="btn secondary" href="projects.html">
+            Explore other projects →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    Elena Chiriță · Data Analytics Portfolio
+</footer>
+
+</body>
+</html>
